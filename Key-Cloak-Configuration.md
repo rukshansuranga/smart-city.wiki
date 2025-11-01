@@ -147,3 +147,19 @@ json editor
     }
   ]
 }
+
+when you add new attribute it is not include for the token or userinfo endpoint.
+
+go to the profile client scope and select by configuration (Add Mapper dropdown) 
+
+select UserAttribute
+
+you need to add mapper to the client scope
+
+<img width="1622" height="1453" alt="image" src="https://github.com/user-attachments/assets/d1b25a54-a40c-4110-9350-5b9a1e95607f" />
+
+you can add this attribute to token or userinfo
+
+add to token - add to access token/ add to ID token
+
+add to userInfo - Add to userinfo

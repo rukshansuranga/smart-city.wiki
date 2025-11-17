@@ -1,5 +1,5 @@
 * **[Getting Started](Home)**
-* **Features**
+* **Testing**
     * [Configuration Guide](Configuration-Guide)
     * [API Reference](API-Reference)
 * [Troubleshooting](FAQ-and-Troubleshooting)

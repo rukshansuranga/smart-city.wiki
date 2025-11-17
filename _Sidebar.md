@@ -1,5 +1,5 @@
 * **[Getting Started](Home)**
 * **Testing**
-    * [Configuration Guide](Configuration-Guide)
+    * [General ComplainTest Flow](General-Complain-Test-Flow)
     * [API Reference](API-Reference)
 * [Troubleshooting](FAQ-and-Troubleshooting)

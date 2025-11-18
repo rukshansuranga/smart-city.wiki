@@ -1,4 +1,5 @@
 1. General complain by resident
+general-complains-with-fixures.yaml
 * Fill the form with following data
   * subject - Recurring Flooding at Samagi Mawatha - Blocked Drain test - (dd-MM-yyyy-hh-mm)
   * detail - 
@@ -9,6 +10,25 @@
   * set priority to Medium
 
 * Save it in test_fixtures table
+
+2. Create and assign ticket to staff by manager
+* complain-ticket-create.spec.ts
+* get fixture and deserialize data field and get subject
+* click complain -> click general complain
+* find complain by subject from complain table
+
+3 Send 1 notification
+* To Staff
+
+4. Update ticket by staff member
+* get fixture and deserialize data field and get subject
+* navigate to ticket list
+* find ticket and click that
+* change following fields
+  * estimate - 240
+  * priority - medium
+  * due date - now + 14 days
+  * status - In Progress
 
 2. Add Comment by resident
 *  search by scenario(create general complain) and get oldest one

@@ -20,7 +20,7 @@ general-complains-with-fixures.yaml
 3 Send 1 notification
 * To Staff
 
-4. Update ticket by staff member
+4 Update ticket by staff member
 * get fixture and deserialize data field and get subject
 * navigate to ticket list
 * find ticket and click that
@@ -30,7 +30,7 @@ general-complains-with-fixures.yaml
   * due date - now + 14 days
   * status - In Progress
 
-5. Add Comment by staff
+5 Add Comment by staff
 *  search by scenario(create general complain) and get oldest one
 *  deserialize data and get subject
 *  go to the general complain list and select complain by subject

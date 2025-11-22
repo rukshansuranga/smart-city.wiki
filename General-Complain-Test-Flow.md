@@ -1,4 +1,4 @@
-1 General complain by resident
+1. General complain by resident
 general-complains-with-fixures.yaml
   * Fill the form with following data
     * subject - Recurring Flooding at Samagi Mawatha - Blocked Drain test - (dd-MM-yyyy-hh-mm)
@@ -11,16 +11,16 @@ general-complains-with-fixures.yaml
 
 * Save it in test_fixtures table
 
-2 Create and assign ticket to staff by manager
+2. Create and assign ticket to staff by manager
 * complain-ticket-create.spec.ts
 * get fixture and deserialize data field and get subject
 * click complain -> click general complain
 * find complain by subject from complain table
 
-3 Send 1 notification
+3. Send 1 notification
 * To Staff
 
-4 Update ticket by staff member
+4. Update ticket by staff member
 * get fixture and deserialize data field and get subject
 * navigate to ticket list
 * find ticket and click that
@@ -30,7 +30,7 @@ general-complains-with-fixures.yaml
   * due date - now + 14 days
   * status - In Progress
 
-5 Add Comment by staff
+5. Add Comment by staff
 *  search by scenario(create general complain) and get oldest one
 *  deserialize data and get subject
 *  go to the general complain list and select complain by subject

@@ -16,6 +16,9 @@ add-complain.yaml
 
 2. Create and assign ticket to staff by manager
 * complain-ticket-create.spec.ts
+`npm run stage
+npx playwright test test/general-complain/complain-to-ticket-initial.spec.ts --headed --retries=0 `
+
 * get fixture and deserialize data field and get subject
 * click complain -> click general complain
 * find complain by subject from complain table

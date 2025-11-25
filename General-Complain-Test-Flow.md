@@ -1,5 +1,8 @@
 1. General complain by resident
-general-complains-with-fixures.yaml
+add-complain.yaml
+
+`maestro test  maestro/flows/general-complain/add-complain.yaml`
+
   * Fill the form with following data
     * subject - Recurring Flooding at Samagi Mawatha - Blocked Drain test - (dd-MM-yyyy-hh-mm)
     * detail - 

@@ -50,4 +50,21 @@ Council Staff (Highways & Drainage Team): Thank you for reporting this issue. Yo
 Comment 2: Resident Follow-up/Clarification (Resident)
 Resident (Complainant): Thank you for the quick response. Can you please confirm that the inspection will also check for the source of the blockage? Simply clearing debris often works only temporarily, and the flooding returns quickly. As noted in my suggestion, if a CCTV survey is needed to check for pipe damage or root ingress, please ensure that is factored into the plan, as this has been an ongoing issue for six months. When should I expect a formal resolution timeline?
 
+## 7. Change Status to Resolved
+* get fixture and deserialize data field and get subject
+* navigate to board
+* select the working item
+* drag to the resolved
+
+## 8. Notification is sent to the Manager
+
+## 9. Manager should see the ticket and close or reopen
+* get fixture and deserialize data field and get subject
+* navigate to Ticket -> Resolved
+* select the working item 
+* click resolved
+
+## 10. Two Notification are sent
+Staff member
+
 

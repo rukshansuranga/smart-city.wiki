@@ -38,7 +38,30 @@ project-management-flow
          select coordinator as type
          assign date - today - 3 months
          
-2. add bids by manager
+4. add bids by manager
+     get the fixture data
+     sign as manager (kumara, 123)
+     click list link under project
+     get the project name from fixture and select it from  project table and click edit button
+     click Tender tab
+       click Create New Tender and it popup form
+         tender name - library project with Access construction
+         submitted date - today - 3 months + 1 week
+         contractor - Access Constructor
+         bid amount - 600000
+         click Create Tender button
+
+         add another tender
+         tender name - library project with Maga
+         submitted date - today - 3 months + 1 week
+         contractor - Access Constructor
+         bid amount - 600000
+         click Create Tender button
+
+
+
+          
+    
 
 4. after bid dates assign project to selected bidder and assign cordinator
 

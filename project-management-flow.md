@@ -1,8 +1,8 @@
 
-1. project-management-flow
+project-management-flow
 
-2. create-project by manager
-   log as staff (mumara, 123)
+1. create-project by manager
+   log as staff (kmumara, 123)
    click new project link in projects sidebar
 
    form data
@@ -25,9 +25,20 @@
    tender opening date - today - 3 months + 2 days
    tender closing date - today - 2 months
    
+2. add fixture to test_fixture
 
-
-3. add bids by manager
+3. assign coordinators
+     get the fixture data
+     sign as manager (kumara, 123)
+     click list link under project
+     get the project name from fixture and select it from  project table and click edit button
+     click coordinators tab
+       click add coordinator button
+         select staff (nuwan, 123)
+         select coordinator as type
+         assign date - today - 3 months
+         
+2. add bids by manager
 
 4. after bid dates assign project to selected bidder and assign cordinator
 

@@ -2,6 +2,30 @@
 1. project-management-flow
 
 2. create-project by manager
+   log as staff (mumara, 123)
+   click new project link in projects sidebar
+
+   form data
+     project name - Main Street Library Revitalization and Accessibility Upgrade
+     description - The Main Street Library, built in 1975, requires a comprehensive renovation to meet modern community needs, improve energy efficiency, and ensure full compliance with current accessibility standards (e.g., ADA/DDA equivalents). The renovation will focus on optimizing interior space, integrating new technology, and creating flexible, multi-purpose community spaces.
+
+   type - Building
+   city - Weliveriya
+   status - New
+   estimated cost - 500000
+   
+   select location
+      click map
+      select search for place text field and add city (Weliveriya), it will populate latitude and longitude
+
+   address - 28 Main street
+   location note - this is near to the Peoples Bank
+   start date - today - 3 months
+   end date - today + 1 month 
+   tender opening date - today - 3 months + 2 days
+   tender closing date - today - 2 months
+   
+
 
 3. add bids by manager
 

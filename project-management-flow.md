@@ -58,16 +58,24 @@ project-management-flow
          bid amount - 600000
          click Create Tender button
 
-
-
-          
-    
-
-4. after bid dates assign project to selected bidder and assign cordinator
+5. after bid dates assign project to selected bidder and assign coordinator
+     get the fixture data
+     sign as manager (kumara, 123)
+     click list link under project
+     get the project name from fixture and select it from  project table and click edit button
+     click Tender project details
+     wait to load select Tender to Award
+     select Access Construction
+     click update
 
 5. notification to the bidder
 
 6. add 1st progress report
+      get the fixture data
+     sign as manager (kumara, 123)
+     click list link under project
+     get the project name from fixture and select it from  project table and click edit button
+     click Tender project details
 
 7. notification send to the project cordinator
 

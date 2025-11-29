@@ -40,7 +40,7 @@ project-management-flow
          
 4. add bids by manager
      get the fixture data
-     sign as manager (kumara, 123)
+     sign as manager (nuwan, 123)
      click list link under project
      get the project name from fixture and select it from  project table and click edit button
      click Tender tab
@@ -65,18 +65,26 @@ project-management-flow
      get the project name from fixture and select it from  project table and click edit button
      click Tender project details
      wait to load select Tender to Award
-     select Access Construction
+     select Maga
      click update
 
-5. notification to the bidder
-
-6. add 1st progress report
-      get the fixture data
-     sign as manager (kumara, 123)
+6. add progress report from contractor
+      sign as contractor (lakmal, 123)
+      click project progress from side bar
+      click project progress tab
+      click add progress report
+  
+7. notification send to the project coordinator    
+  
+8. reviewed the progress report
+     get the fixture data
+     sign as manager (nuwan, 123)
      click list link under project
      get the project name from fixture and select it from  project table and click edit button
      click Tender project details
-
-7. notification send to the project cordinator
-
-8. review the report by cordinator 
+     click update approval and its open update project progress approval
+     select approved from approval status dropdown
+     add approved note - it is successfully finished
+     click update button
+     
+8. review the report by coordinator 

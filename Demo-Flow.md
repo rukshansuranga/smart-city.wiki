@@ -74,3 +74,27 @@ sign in as staff (Lankika)
 
 sign in as Manager(Kumara)
 	resolve ticket
+
+TAX Management
+
+login as manager (kumara)
+add landparcel
+add taxable units inside landparcel
+
+add assesments for taxable units for 2024/2025
+
+add one payment for 2024 at after 1 week Q4
+
+run tax background job 8 times for 2024/2025
+
+resident sign in to the mobile app
+resident need to see 2025 arrear
+q1-q4 basket and checkout the arrear
+
+
+
+
+
+
+
+

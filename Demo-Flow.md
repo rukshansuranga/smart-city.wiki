@@ -50,36 +50,27 @@ select the projet and click mange progress
 Add progress
 
 sign in as coordinator (lankika)
-select the project
-all progress report can be seen
-update approvals
+	select the project
+	all progress report can be seen
+	update approvals
 
 Resident Mobile application view
 
-Projects -> Road/4 
-project list can be seen
-click project want to see
-4 Tabs (Project details, Progress, Feedback, Complains)
+	Projects -> Road/4 
+	project list can be seen
+	click project want to see
+	4 Tabs (Project details, Progress, Feedback, Complains)
 
 Add Complain
 	Click complains tab and add complain button click
 	add complain
 
 sign in as manager (Kumara) to web portal
-assign to complain to staff memeber
+	assign to complain to staff memeber
 
 sign in as staff (Lankika)
-go to the board or ticket then drag or change the status
-chage state onprogress -> resolve
+	go to the board or ticket then drag or change the status
+	chage state onprogress -> resolve
 
 sign in as Manager(Kumara)
-resolve ticket
-
-
-	
-
-
-
-
-
-
+	resolve ticket

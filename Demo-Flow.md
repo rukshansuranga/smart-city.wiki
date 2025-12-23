@@ -92,6 +92,56 @@ resident need to see 2025 arrear
 q1-q4 basket and checkout the arrear
 
 
+Propert Tax
+
+Sign in as manager
+go to the land registry menu
+create land parcel
+  Parcel Id
+  Owner name
+  Address
+check in the parcel table
+
+create taxable unit
+  click landparcel 
+  select add unit in context menu
+    Unit Id
+    Unit type
+    Floor area
+    Unit Address
+
+check the taxable unit table
+
+add Assessment table record for taxable unit
+
+Script
+
+``
+INSERT INTO "Assessments" (
+    "TaxableUnitID", 
+    "TaxYear", 
+    "AnnualValue", 
+    "TaxRate", 
+    "AnnualTaxAmount", 
+    "AssessmentDate"
+) 
+VALUES (
+    9,            -- TaxableUnitID (Integer/UUID)
+    2024,           -- TaxYear (Integer)
+    5000000.00,       -- AnnualValue (Numeric/Decimal)
+    5,           -- TaxRate (Numeric/Decimal)
+    25000.00,        -- AnnualTaxAmount (Numeric/Decimal)
+    '2024-01-02 06:56:17.444583'    -- AssessmentDate (Date)
+);
+``
+
+then backgroun job should run quarterly
+
+We can simulate it using SCRIPT
+
+
+
+
 
 
 

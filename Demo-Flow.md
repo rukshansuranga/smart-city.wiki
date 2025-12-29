@@ -1,58 +1,63 @@
-Registration
-	Register Resident through Mobile
-	check Resident table
+Registration   
+>Register Resident through Mobile   
+>check Resident table
 
-Create General complain
-	log as resident to mobile app	
-	Create General Complain with Video, Photo and voice in Mobile
+Create General complain   
+>log as resident to mobile app   
+>Create General Complain with Video, Photo and voice in Mobile
 
-	log to Council portal as manager (Kumara )
-	go to the general complain create a ticket and assign to staff with required information
-	notification is sent to Staff with ticket is created
+log to Council portal as manager (Kumara )
+>go to the general complain  
+>create a ticket and assign to staff with required information   
+>notification is sent to Staff with ticket is created
+
+log as staff (lankika)  
+>go to the board, above ticket can be seen in the first 	column(Open)  
+>add Comment  
+>drag and drop to second column(In Progress)  
+>notification is sent to resident with ticket is created  
+>add note and drag and drop to third column(Resolved)  
+>notification is sent to manager with ticket is resolved
 
 
-	log as staff (lankika)  and go to the board, above ticket can be seen in the first 	column(Open)
-	add Comment
-	drag and drop to second column(In Progress)
-	notification is sent to resident with ticket is created
-	add note and drag and drop to third column(Resolved)
-	notification is sent to manager with ticket is resolved
+log as manager(Kumara)  
+>go to the resolve ticket
+>you can see resolved ticket
+>you can check the ticket and if you happy close it
 
+>rating notification is sent to the resident
 
-	log as manager and go to the resolve ticket
-	you can see resolved ticket
-	you can check the ticket and if you happy close it
+Sign in as resident in mobile app
+>residents mobile notification can be seen
+>go to the notification and rate the service
 
-	rating notification is sent to the resident
+Create Project  
+> log as manager (kumara)  
+> go to project page
+> Create project using information
 
-	residents mobile notification can be seen
-	go to the notification and rate the service
+assign coordinators
+>go to the project edit page
+>go to the coordinator tab
+>add coordinator (2)
+1. Coordinator (Lankika)
+2. Supporter (Nuwan)
 
-Create Project
+Add Tenders
+>add 2 tenders to Maga and Access construction
 
-	log as manager (kumara)
-	go to project page
+award tender
+>selected low bid tender (Maga)
 
-	assign coordinators
-		go to the project edit page
-		go to the coordinator tab
-		add coordinator (2)
-		1. Coordinator (Lankika)
-		2. Supporter (Nuwan)
-
-	Add Tenders
-	award tender
-	selected low bid tender (Maga)
-
-sign in as contractor (lakmal)
-submit progress bar 
-select the projet and click mange progress
-Add progress
+sign in as contractor (lakmal) Maga
+>submit progress bar 
+>select the projet and click mange progress
+>Add progress
 
 sign in as coordinator (lankika)
-	select the project
-	all progress report can be seen
-	update approvals
+>select the project
+>all progress report can be seen
+>update approvals
 
 Resident Mobile application view
 

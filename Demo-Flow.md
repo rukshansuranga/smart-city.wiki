@@ -59,63 +59,57 @@ sign in as coordinator (lankika)
 >all progress report can be seen
 >update approvals
 
-Resident Mobile application view
+Resident Mobile application view   
+>Projects -> Road/4  
+>project list can be seen   
+>click project want to see   
+>4 Tabs (Project details, Progress, Feedback, Complains)
 
-	Projects -> Road/4 
-	project list can be seen
-	click project want to see
-	4 Tabs (Project details, Progress, Feedback, Complains)
+Add Complain(Complains tab)   
+>Click complains tab and add complain button click   
+>add complain
 
-Add Complain
-	Click complains tab and add complain button click
-	add complain
+sign in as manager (Kumara) to web portal  
+>assign to complain to staff memeber
 
-sign in as manager (Kumara) to web portal
-	assign to complain to staff memeber
+sign in as staff (Lankika)  
+>go to the board or ticket then drag or change the status  
+>chage state onprogress -> resolve
 
-sign in as staff (Lankika)
-	go to the board or ticket then drag or change the status
-	chage state onprogress -> resolve
-
-sign in as Manager(Kumara)
-	resolve ticket
+sign in as Manager(Kumara)  
+>resolve ticket
 
 TAX Management
 
-login as manager (kumara)
-add landparcel
-add taxable units inside landparcel
-
-add assesments for taxable units for 2024/2025
-
-add one payment for 2024 at after 1 week Q4
-
-run tax background job 8 times for 2024/2025
-
-resident sign in to the mobile app
-resident need to see 2025 arrear
-q1-q4 basket and checkout the arrear
-
-
-Propert Tax
-
-Sign in as manager
-go to the land registry menu
-create land parcel
+Sign in as manager (Kumara)  
+>go to the land registry menu  
+>create land parcel
   Parcel Id
   Owner name
-  Address
-check in the parcel table
+  Address  
+>check in the parcel table
 
-create taxable unit
-  click landparcel 
-  select add unit in context menu
+create taxable unit  
+>click landparcel  
+>select add unit in context menu
     Unit Id
     Unit type
     Floor area
     Unit Address
 
-check the taxable unit table
+>check the taxable unit table
+
+add assessments for taxable units for 2024/2025
+
+add one payment for 2024 at after 1 week Q4
+
+run tax background job 8 times for 2024/2025
+
+scripts are below
+
+resident sign in to the mobile app   
+resident need to see 2025 arrear   
+q1-q4 basket and checkout the arrear
 
 add Assessment table record for taxable unit
 

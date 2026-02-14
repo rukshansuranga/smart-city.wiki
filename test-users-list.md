@@ -22,25 +22,25 @@ dcab6a93-c689-4b6a-9f11-4bda89ba0cb2
 
 user
 Ajith
-0c895075-b8e6-48f9-bb9e-2c9db9d7207a
+8ff7506c-560b-4dba-9548-79e4c3fb1e86
 admin
 
 kumara
-43e63068-a5fd-4a45-acfb-0383ff4d45ea
+58faafe1-c1cb-4483-bf9e-37f40f5eaf13
 manager
 
 lakmal
-d0eca5fa-8cf4-4256-ab6a-9405c789c1b1
+7f08c738-5186-4829-8870-069d8c8ab83e
 contractor
 
-lakmal 
-d0eca5fa-8cf4-4256-ab6a-9405c789c1b1 contractor
+rasika
+2625761b-bfc7-43d8-9c87-67d38c5d4808
 contractor
 
-lankika
-c8d6a4e8-3b6c-4575-b32e-8a746aab27a9
+lanka
+9e1f9310-b57c-4832-a8ae-c76c26112b21
 staff
 
 nuwan
-ef6b5d47-dee9-43a7-91dd-14755a2ed7b9
+751d7860-a216-4919-9d60-f0215a8a18dc
 staff

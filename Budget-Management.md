@@ -12,75 +12,75 @@ BudgetItems
 Schema
 
 CouncilFiscalYears
-  CouncilFiscalYearId
-  Council
-  YearLabel
-  StartDate
-  EndDate
-  ProposalSubmissionDeadline
-  Status
-  TotalBudgetAmount
-  META
+*   CouncilFiscalYearId
+*   Council
+*   YearLabel
+*   StartDate
+*   EndDate
+*   ProposalSubmissionDeadline
+*   Status
+*   TotalBudgetAmount
+*   META
 
 BudgetCategory
-  CategoryId
-  FiscalYearId
-  Name
-  Description
-  TotalAllocaton
-  Code
-  META
+*   CategoryId
+*   FiscalYearId
+*   Name
+*   Description
+*   TotalAllocaton
+*   Code
+*   META
 
 BudgetCategoryMapping
-  CategoryMappingId
-  SourceCategoryId
-  TargetCategoryId
-  MappingType
-  Note
-  META
+*   CategoryMappingId
+*   SourceCategoryId
+*   TargetCategoryId
+*   MappingType
+*   Note
+*   META
 
 BudgetProposals
-  ProposalId
-  ResidentId
-  StaffId
-  CouncilId
-  CategoryId
-  Title
-  Description
-  EstimatedCost
-  Status
-  IsPrivate
-  META
+*   ProposalId
+*   ResidentId
+*   StaffId
+*   CouncilId
+*   CategoryId
+*   Title
+*   Description
+*   EstimatedCost
+*   Status
+*   IsPrivate
+*   META
 
 BudgetProposalStatusLogs
-  ProposalStatusLogId
-  ProposalId
-  Status
-  Notes
-  META
+*   ProposalStatusLogId
+*   ProposalId
+*   Status
+*   Notes
+*   META
 
 BudgetProposalVotes
-  ProposalVoteId
-  ProposalId
-  ResidentId
-  CouncilId
-  VoteType
-  Comment
-  VotedAt
+*   ProposalVoteId
+*   ProposalId
+*   ResidentId
+*   CouncilId
+*   VoteType
+*   Comment
+*   VotedAt
 
  BudgetItems
-  BudgetItemId
-  CategoryId
-  ProposalId
-  Title
-  Description
-  PlannedAmount
-  ActualSpent
-  Status
-  StartDate
-  EndDate
-  ResponsibleDepartment
-  META
+*   BudgetItemId
+*   CategoryId
+*   ProposalId
+*   Title
+*   Description
+*   PlannedAmount
+*   ActualSpent
+*   Status
+*   StartDate
+*   EndDate
+*   ResponsibleDepartment
+*   META
 
 
 

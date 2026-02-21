@@ -1,8 +1,8 @@
 Budget is composed by following components
 
-FiscalYear
-BudgetCategories
-BudgetProposals
+FiscalYear  
+BudgetCategories  
+BudgetProposals  
   Proposal votes
 
 BudgetItems
@@ -18,7 +18,7 @@ CouncilFiscalYears
 *   StartDate
 *   EndDate
 *   ProposalSubmissionDeadline
-*   Status
+*   Status - Draft, Review, Active, Closed
 *   TotalBudgetAmount
 *   META
 
@@ -48,7 +48,7 @@ BudgetProposals
 *   Title
 *   Description
 *   EstimatedCost
-*   Status
+*   Status - Pending, UnderReview, Approved, Rejected, Review, Funded, Completed
 *   IsPrivate
 *   META
 
@@ -64,7 +64,7 @@ BudgetProposalVotes
 *   ProposalId
 *   ResidentId
 *   CouncilId
-*   VoteType
+*   VoteType - 1: Support/Upvote, 0: Neutral, -1: Oppose/Downvote
 *   Comment
 *   VotedAt
 
@@ -76,7 +76,7 @@ BudgetProposalVotes
 *   Description
 *   PlannedAmount
 *   ActualSpent
-*   Status
+*   Status - Planned, InProgress, Completed, Cancelled
 *   StartDate
 *   EndDate
 *   ResponsibleDepartment
